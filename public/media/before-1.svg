@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="75%">
+      <stop offset="0%" stop-color="#151921"/>
+      <stop offset="100%" stop-color="#0F1115"/>
+    </radialGradient>
+    <linearGradient id="teethGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E3CE9F"/>
+      <stop offset="100%" stop-color="#D8C08A"/>
+    </linearGradient>
+    <linearGradient id="lipGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C25B67"/>
+      <stop offset="100%" stop-color="#8E3F4E"/>
+    </linearGradient>
+    <clipPath id="mouth">
+      <path d="M110 300 Q400 120 690 300 Q400 480 110 300 Z"/>
+    </clipPath>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <path d="M80 300 Q400 80 720 300 Q400 520 80 300 Z" fill="url(#lipGrad)"/>
+  <path d="M110 300 Q400 120 690 300 Q400 480 110 300 Z" fill="#201014"/>
+  <g clip-path="url(#mouth)">
+    <rect x="100" y="112" width="600" height="62" fill="#D98C94"/>
+    <path d="M100 168 H700 V300 Q400 352 100 300 Z" fill="url(#teethGrad)"/>
+    <line x1="170" y1="170" x2="170" y2="315" stroke="rgba(15,17,21,0.12)" stroke-width="3"/><line x1="240" y1="170" x2="240" y2="315" stroke="rgba(15,17,21,0.12)" stroke-width="3"/><line x1="310" y1="170" x2="310" y2="315" stroke="rgba(15,17,21,0.12)" stroke-width="3"/><line x1="380" y1="170" x2="380" y2="315" stroke="rgba(15,17,21,0.12)" stroke-width="3"/><line x1="450" y1="170" x2="450" y2="315" stroke="rgba(15,17,21,0.12)" stroke-width="3"/><line x1="520" y1="170" x2="520" y2="315" stroke="rgba(15,17,21,0.12)" stroke-width="3"/><line x1="590" y1="170" x2="590" y2="315" stroke="rgba(15,17,21,0.12)" stroke-width="3"/>
+    
+      <ellipse cx="300" cy="250" rx="55" ry="26" fill="#B9975B" opacity="0.35"/>
+      <ellipse cx="470" cy="270" rx="70" ry="22" fill="#A98848" opacity="0.3"/>
+      <ellipse cx="380" cy="300" rx="40" ry="16" fill="#B9975B" opacity="0.25"/>
+    <path d="M150 428 Q400 468 650 428 V486 Q400 522 150 486 Z" fill="#D8C08A" opacity="0.92"/>
+    
+  </g>
+  <path d="M80 300 Q400 80 720 300" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="4"/>
+</svg>

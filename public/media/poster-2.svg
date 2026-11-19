@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="38%" r="80%">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.5"/>
+      <stop offset="55%" stop-color="#151921"/>
+      <stop offset="100%" stop-color="#0F1115"/>
+    </radialGradient>
+  </defs>
+  <rect width="720" height="1280" fill="url(#g)"/>
+  <text x="360" y="560" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="300" fill="#D4AF37" opacity="0.9">Z</text>
+  <circle cx="470" cy="540" r="26" fill="#D4AF37"/>
+  <text x="360" y="760" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="56" fill="#FAFAFA">LED-активация</text>
+  <text x="360" y="830" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#94A3B8">холодный свет Z-Light</text>
+  <rect x="60" y="1150" width="600" height="2" fill="#D4AF37" opacity="0.5"/>
+  <text x="360" y="1210" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#E2E8F0" opacity="0.7">clinic-z.ru</text>
+</svg>

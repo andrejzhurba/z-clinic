@@ -1,26 +1,88 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ============================================================
+   Z Clinic — design tokens (светлая тема: Clean Aesthetic & Medical Luxury)
+   Жемчуг / алебастр + глубокий янтарь-шампань, футер — графитовый якорь
+   ============================================================ */
+@theme {
+  --color-ink: #f8fafc; /* фон страницы (но название историческое) */
+  --color-ink-2: #ffffff; /* чередующиеся секции */
+  --color-ink-3: #ffffff; /* карточки */
+  --color-pearl: #0f172a; /* заголовки (инвертированная семантика) */
+  --color-silver: #334155; /* основной текст */
+  --color-muted: #475569; /* второстепенный текст */
+  --color-gold: #b4861c; /* акцент: глубокий янтарь/шампань */
+  --color-gold-soft: #c59b27;
+  --color-gold-deep: #8f6b14;
+  --color-ice: #0284c7; /* медицинский ледяной голубой */
+
+  --shadow-glow-gold: 0 14px 34px -12px rgb(180 134 28 / 0.45);
+  --shadow-card: 0 10px 30px -10px rgb(15 23 42 / 0.06);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-manrope), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-ink);
+  color: var(--color-silver);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--color-gold);
+  color: #ffffff;
+}
+
+/* Visible focus for keyboard navigation (a11y) */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@layer utilities {
+  .container-site {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .text-gradient-gold {
+    background: linear-gradient(100deg, #b4861c 0%, #8f6b14 45%, #c59b27 70%, #8f6b14 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, rgb(15 23 42 / 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(15 23 42 / 0.045) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
 }
