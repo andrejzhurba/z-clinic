@@ -12,7 +12,6 @@ export default function PageHero({
 }) {
   return (
     <section className="relative overflow-hidden border-b border-slate-200">
-      <div className="pointer-events-none absolute inset-0 bg-grid" aria-hidden />
       <div
         className="pointer-events-none absolute -top-32 left-1/2 h-[380px] w-[680px] -translate-x-1/2 rounded-full bg-gold/10 blur-[120px]"
         aria-hidden
